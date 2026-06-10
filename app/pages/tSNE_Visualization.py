@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import os
 import sys
 
@@ -13,6 +14,8 @@ ROOT_DIR = os.path.abspath(
 if ROOT_DIR not in sys.path:
     sys.path.append(ROOT_DIR)
 
+=======
+>>>>>>> a1a8e7b8d5ed49933d0e266b6ed3e000fa4e4b6f
 import streamlit as st
 import pandas as pd
 import plotly.express as px
@@ -23,6 +26,7 @@ st.title(
     "📉 t-SNE Visualization"
 )
 
+<<<<<<< HEAD
 import pickle
 
 with open(
@@ -30,6 +34,11 @@ with open(
     "rb"
 ) as file:
     embedding = pickle.load(file)
+=======
+embedding = load_object(
+    "artifacts/tsne_embedding.pkl"
+)
+>>>>>>> a1a8e7b8d5ed49933d0e266b6ed3e000fa4e4b6f
 
 clusters = pd.read_csv(
     "artifacts/cluster_labels.csv"
